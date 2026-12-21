@@ -57,7 +57,3 @@ Common issues and solutions
 - Guided Installation: Easy setup with interactive prompts
 - Bridge Support: Telegram, WhatsApp, Signal, Slack, IRC bridges
 - Security Features: Automatic SSL, encryption support
-
-## Support
-
-For complete documentation, please see the [Wiki](https://github.com/Fricofresh/matrix-server-setup/wiki) or check the `docs/` directory in this repository.
