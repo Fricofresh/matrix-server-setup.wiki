@@ -35,9 +35,6 @@ Complete installation process with step-by-step instructions
 ### Configuration Guide  
 Environment variables and .env file setup
 
-### System Requirements
-Hardware specifications and software dependencies
-
 ### Security Best Practices
 Network security, SSL/TLS, authentication and container security
 
